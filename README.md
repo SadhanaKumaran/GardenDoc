@@ -2,7 +2,7 @@
 
 A website that does a quick leaf disease check for home gardeners. The model runs in the browser, so photos are not uploaded to a server.
 
-**Live demo:** ADD-YOUR-VERCEL-LINK
+**Live demo:** https://gardendoc.vercel.app/
 
 ## Features
 
